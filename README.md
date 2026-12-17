@@ -1,6 +1,6 @@
 <h1 align="center">Value as Memory: Online Value-Guided Post-Training for General Robot Policies</h1>
 
-<p align="center"><sub><strong>ICLR 2027</strong></sub></p>
+<p align="center"><strong>ICLR 2027</strong></p>
 
 <p align="center">
 <a href="https://virlus.github.io/">Wenye Yu</a><sup>1,2,&#42;</sup>,
